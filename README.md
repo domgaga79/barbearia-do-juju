@@ -1,5 +1,8 @@
 # Barbearia do Juju
 
+[![PHP - sintaxe](https://github.com/domgaga79/barbearia-do-juju/actions/workflows/php-lint.yml/badge.svg)](https://github.com/domgaga79/barbearia-do-juju/actions/workflows/php-lint.yml)
+
+
 Site de apresentação e sistema de agendamento para serviços de barbearia.
 
 **Desenvolvimento:** Bacuri Digital — Iuri Abreu Garcia.
@@ -26,3 +29,7 @@ Para avaliar o projeto localmente, utilize um servidor compatível com a tecnolo
 ## Portfólio
 
 [Catálogo Bacuri Digital](https://github.com/domgaga79/bacuri-sistemas) · [Perfil do desenvolvedor](https://github.com/domgaga79)
+
+## Validação automatizada
+
+O [workflow PHP lint](.github/workflows/php-lint.yml) verifica apenas a sintaxe PHP dos arquivos versionados com PHP 8.4. Não executa a aplicação, não acessa banco e não realiza deploy. Não comprova compatibilidade de runtime, instalação completa ou funcionamento das integrações.
